@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ação - A Adrenalina Te Espera</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            background: linear-gradient(135deg, #3d0000 0%, #000000 100%);
+            color: #eeeeee;
+            line-height: 1.6;
+        }
+        .header {
+            padding: 40px 20px;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.4);
+            border-bottom: 3px solid #ff4500;
+        }
+        .header h1 {
+            margin: 0;
+            font-family: 'Oswald', sans-serif;
+            color: #ff4500;
+            font-size: 3em;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .header p {
+            font-size: 1.2em;
+            font-style: italic;
+            color: #eeeeee;
+        }
+        .content {
+            padding: 40px;
+            text-align: center;
+        }
+        .content h2 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 2em;
+            color: #eeeeee;
+            margin-bottom: 20px;
+        }
+        .description {
+            max-width: 800px;
+            margin: 0 auto 40px auto;
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            justify-content: center;
+        }
+        .game-card {
+            background-color: #3d0000;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .game-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.7);
+        }
+        .game-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .game-card h3 {
+            font-family: 'Oswald', sans-serif;
+            color: #ff4500;
+            margin-top: 10px;
+        }
+        .game-card p {
+            font-size: 0.9em;
+            color: #eeeeee;
+        }
+        .video-highlight {
+            padding: 40px 0;
+            text-align: center;
+        }
+        .video-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+        }
+        .video-item {
+            flex: 1 1 45%;
+            max-width: 550px;
+            background-color: #3d0000;
+            border-radius: 15px;
+            padding: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+        }
+        .video-item a {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+            position: relative;
+        }
+        .video-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+        .video-item a:hover img {
+            transform: scale(1.03);
+        }
+        .video-item h3 {
+            font-family: 'Oswald', sans-serif;
+            margin-top: 15px;
+            color: #ff4500;
+        }
+        .video-description {
+            font-size: 0.9em;
+            color: #a0a0a0;
+        }
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80px;
+            height: 80px;
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.3s;
+        }
+        .play-button:hover {
+            background-color: rgba(255, 255, 255, 1);
+        }
+        .play-button::before {
+            content: '▶';
+            font-size: 40px;
+            color: #ff4500;
+        }
+        .footer {
+            background: rgba(0, 0, 0, 0.4);
+            padding: 20px;
+            text-align: center;
+            border-top: 3px solid #ff4500;
+            margin-top: 40px;
+        }
+        .footer a {
+            color: #ff4500;
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+        .footer a:hover {
+            color: #eeeeee;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Plataforma de Jogos Zona Troll</h1>
+          <img src="img/img troll 1.jpg" alt="Imagem de um troll">
+        <p>A Adrenalina Te Espera</p>
+    </div>
+
+    <div class="content">
+        <div class="description">
+            <p>Prepare-se para a ação. O gênero de ação coloca você no meio do combate, com desafios rápidos e intensos. Corra, atire e lute para sobreviver e alcançar seus objetivos.</p>
+        </div>
+        
+        <h2>Jogos de Ação em Destaque</h2>
+        <div class="games-grid">
+            <div class="game-card">
+                <img src="img/Tomb Raider img 1.jpeg"Tomb Raider (2013)">
+                <h3>Tomb Raider (2013)</h3>
+                <p>A história decorre em Yamatai, uma ilha onde a protagonista e os seus amigos naufragaram. Lara tem que salvá-los, além de ter que lutar contra os habitantes e os perigos naturais da ilha. A jogabilidade foca-se mais na sobrevivência e na ação, embora também se possa usar a exploração para conhecer Yamatai, revisitando locais, ou tentar completar missões secundárias, como as tumbas de desafio opcionais.</p>
+            </div>
+            <div class="game-card">
+                <img src="img/Devil 3 img 2.jpg" Devil May Cry 3 Special Edition>
+                <h3>Devil May Cry 3 Special Edition</h3>
+                <p>A história centra-se na relação disfuncional de Dante com o seu irmão gémeo Vergil. Os eventos acontecem na altura em que Dante tinha aberto a sua agência de caçador de demónios, e antes de herança demoníaca de Dante atingir todo o seu potencial.</p>
+            </div>
+            <div class="game-card">
+                <img src="img/Castlevania img 3.jpg"Castlevania Lords Of Shadow">
+                <h3>Castlevania Lords Of Shadow</h3>
+                <p>Ele é um jogo de aventura que se passa num ambiente de fantasia na Europa mediterrânea durante a Idade Média. Foi desenvolvido pela Mercury Steam e Kojima Productions e lançado pela Konami.</p>
+            </div>
+        </div>
+        
+    <div class="video-highlight">
+            <h2>Adrenalina Pura</h2>
+            <div class="video-container">
+                <div class="video-item">
+                    <a href="https://www.youtube.com/watch?v=enKTFur1XEg" target="_blank">
+                        <img src="https://i.ytimg.com/vi/enKTFur1XEg/maxresdefault.jpg" alt="Thumbnail do vídeo de Tomb Raider">
+                        <div class="play-button"></div>
+                    </a>
+                    <h3>Por que TOMB RAIDER 2013 é o MELHOR jogo da SAGA?</h3>
+                    <p class="video-description">Análise aprofundada do aclamado Tomb Raider de 2013, explorando sua história e impacto na franquia.</p>
+                </div>
+                <div class="video-item">
+                    <a href="https://www.youtube.com/watch?v=mWqm_zj6amY" target="_blank">
+                        <img src="https://i.ytimg.com/vi/mWqm_zj6amY/maxresdefault.jpg" alt="Thumbnail do vídeo de Devil May Cry 3">
+                        <div class="play-button"></div>
+                    </a>
+                    <h3>Devil May Cry 3 - Diabolicamente Estiloso</h3>
+                    <p class="video-description">Um gameplay épico e análise do clássico Devil May Cry 3, o jogo que definiu o gênero de ação.</p>
+                </div>
+                <div class="video-item">
+                    <a href="https://www.youtube.com/watch?v=cc6F_hbWGBg" target="_blank">
+                        <img src="https://i.ytimg.com/vi/cc6F_hbWGBg/maxresdefault.jpg" alt="Thumbnail do vídeo de Castlevania Lords of Shadow">
+                        <div class="play-button"></div>
+                    </a>
+                    <h3>O COMEÇO DA JORNADA! - CASTLEVANIA: LORDS OF SHADOW - Parte 1</h3>
+                    <p class="video-description">Assista ao início da jornada épica em Castlevania: Lords of Shadow e prepare-se para o combate.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="footer">
+        <a href="https://www.instagram.com/enoquelj/" target="_blank">Instagram</a> 
+        <a href="https://wa.me/5538991621554" target="_blank">WhatsApp</a>
+        <a href="mailto:enoquelj@gmail.com" target="_blank">E-mail</a>
+        <p>&copy; 2025 Plataforma de Jogos Zona Troll. Todos os direitos reservados.</p>
+    </div>
+
+</body>
+</html>
